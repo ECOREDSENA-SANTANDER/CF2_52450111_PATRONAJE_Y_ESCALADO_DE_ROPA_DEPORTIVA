@@ -293,26 +293,28 @@
                 img(src='@/assets/curso/temas/t1/17.png', alt='')
 
 
-
+      
       .row.justify-content-center.mb-5(data-aos='fade-right')
-        .col-sm-12.col-lg-8
-          .bg-color-3.p-5
-            img.mb-3.w-cus-11(src='@/assets/curso/temas/t1/18.svg', alt='')
-            p.mb-0 #[b Nota para tejido plano:] en tejido plano, el trazado de la manga ranglán incorpora holguras en las líneas de ensamble y puede requerir ajustes en la profundidad del corte diagonal para garantizar la amplitud necesaria en el movimiento del brazo. Las costuras de unión entre manga y cuerpo deben contemplar márgenes de costura definidos y piquetes de ensamble precisos para asegurar la correcta alineación de las piezas durante la confección. 
+        .col-sm-12.col-lg-8.bg-color-3.px-5.py-4
+          .row.justify-content-center.mb-0
+            .col-sm-12.col-lg-2.d-none.d-lg-block
+              img(src='@/assets/curso/temas/t1/18.svg', alt='')
+            .col-sm-12.col-lg-10
+                p.mb-0 #[b Nota para tejido plano:] en tejido plano, el trazado de la manga ranglán incorpora holguras en las líneas de ensamble y puede requerir ajustes en la profundidad del corte diagonal para garantizar la amplitud necesaria en el movimiento del brazo. Las costuras de unión entre manga y cuerpo deben contemplar márgenes de costura definidos y piquetes de ensamble precisos para asegurar la correcta alineación de las piezas durante la confección. 
 
-
+      .titulo-sexto.color-acento-contenido.mb-1
+        h5 Figura 7. 
+        span Trazo del delantero de la camiseta manga ranglán
       .row.justify-content-center.mb-5.align-items-end(data-aos='fade-right')
+        .col-sm-12.col-lg-4
+          figure.bg-color-1.p-3.mb-1.br-1
+            img.w-cus-12(src='@/assets/curso/temas/t1/21.svg', alt='Diagrama técnico de patronaje de una prenda en vista plana. Se identifican líneas estructurales del cuerpo como busto, tórax y cintura, junto con el centro delantero. Desde la zona superior se proyectan varias líneas diagonales que indican la modificación del patrón según la inclinación. Se señalan puntos de referencia y segmentos que guían el trazado y ajuste de la pieza.')
+          figcaption.mb-0 Fuente: Donnanno (2018).
+          
         .col-sm-12.col-lg-5.mb-cus.bg-color-1.p-2.br-1.align-items-center
             img(src='@/assets/curso/temas/t1/20.png', alt='Prenda superior de manga corta con cuello redondo. Presenta cuerpo central liso y mangas unidas en una sola pieza desde el cuello.')
          
 
-        .col-sm-12.col-lg-4
-          .titulo-sexto.color-acento-contenido.mb-1
-            h5 Figura 7. 
-            span Trazo del delantero de la camiseta manga ranglán
-          figure.bg-color-1.p-2.mb-1.br-1
-            img.w-cus-12(src='@/assets/curso/temas/t1/21.svg', alt='Diagrama técnico de patronaje de una prenda en vista plana. Se identifican líneas estructurales del cuerpo como busto, tórax y cintura, junto con el centro delantero. Desde la zona superior se proyectan varias líneas diagonales que indican la modificación del patrón según la inclinación. Se señalan puntos de referencia y segmentos que guían el trazado y ajuste de la pieza.')
-          figcaption.mb-0 Fuente: Donnanno (2018).
         .col-sm-12.col-lg-3.d-none.d-lg-block
           img(src='@/assets/curso/temas/t1/19.png', alt='')
 
@@ -518,37 +520,37 @@
           tbody
             tr
               td.text-center 1
-              td.fw-bold Trazar la base del corpiño.
+              td Trazar la base del corpiño.
               td Holgura tórax y cadera = 10 -12 cm.
               td Se traza la base del corpiño aplicando las medidas del cuadro de tallas con la holgura correspondiente para tejido de punto. Se definen las líneas de tórax, busto y cintura.
               td Líneas tórax, busto y cintura.
             tr
               td.text-center 2
-              td.fw-bold Trazar el escote delantero y trasero.
+              td Trazar el escote delantero y trasero.
               td Según la figura del plano.
               td Se traza el escote delantero con la curva correspondiente partiendo desde el centro delantero. El escote trasero se traza de forma más cerrada siguiendo las proporciones del plano.
               td Puntos U, U1, U2 / G1, P, P1.
             tr
               td.text-center 3
-              td.fw-bold Construir la sisa.
+              td Construir la sisa.
               td Curva según puntos del plano.
               td Desde los puntos de hombro se traza la curva de la sisa delantera y trasera con el curvígrafo, verificando que la profundidad sea proporcional a la talla.
               td Puntos Z1, J1, Q / G1, L.
             tr
               td.text-center 4
-              td.fw-bold Hacer la extensión del centro delantero.
+              td Hacer la extensión del centro delantero.
               td Según ancho de cremallera.
               td Se traza la extensión del centro delantero para alojar la cremallera, paralela a la línea de centro delantero. Se repite la misma extensión en la parte inferior para la jareta.
               td Centro delantero / línea cremallera.
             tr
               td.text-center 5
-              td.fw-bold Trazar el bolsillo canguro.
+              td Trazar el bolsillo canguro.
               td Según la figura.
               td Se ubica y traza el bolsillo canguro sobre el delantero siguiendo la forma y posición indicadas en el plano.
               td Bolsillo canguro / línea busto.
             tr
               td.text-center 6
-              td.fw-bold Verificar y completar el trazado.
+              td Verificar y completar el trazado.
               td No aplica.
               td Se verifican la simetría y las proporciones de todas las líneas trazadas. Se definen con precisión los bordes de costura de la pieza delantera y trasera antes de proceder al despiece.
               td Líneas bajos B - E / C1 - E1.
@@ -587,43 +589,43 @@
           tbody
             tr
               td.text-center 1
-              td.fw-bold Trazar el rectángulo base.
+              td Trazar el rectángulo base.
               td A - B = largo manga / B - C = sector axilar x 2 cm + 1 cm.
               td Se traza un rectángulo cuyo alto corresponde al largo de manga y cuyo ancho se obtiene multiplicando el sector axilar por 2 y sumando 1 cm. Este rectángulo es la estructura base sobre la que se construye toda la manga.
               td Rectángulo ABCD.
             tr
               td.text-center 2
-              td.fw-bold Ubicar el punto de codo y el centro hombro.
+              td Ubicar el punto de codo y el centro hombro.
               td A - A1 = 9 cm / D - D2 = 1.5 cm.
               td Desde A se bajan 9 cm para obtener A1, punto de referencia del codo. Desde D se desplazan 1.5 cm hacia el interior para obtener D2, que define el centro del hombro.
               td Puntos A1 y D2.
             tr
               td.text-center 3
-              td.fw-bold Trazar la línea de codo.
+              td Trazar la línea de codo.
               td A mitad de A - B.
               td Se ubica el punto medio entre A y B y se traza una línea horizontal que define la línea de codo. Desde este punto se traza la línea E - F que cruza toda la manga.
               td Línea codo E - F.
             tr
               td.text-center 4
-              td.fw-bold Definir el ancho de bocamanga.
+              td Definir el ancho de bocamanga.
               td B - B1 = ancho manga deseado / 2.
               td Se toma la mitad del ancho de bocamanga deseado y se marca desde B hacia cada lado para obtener B1 y C. Esto define el ancho final de la manga en su parte inferior.
               td Puntos B1 y C / línea bajos.
             tr
               td.text-center 5
-              td.fw-bold Construir la copa delantera y trasera.
+              td Construir la copa delantera y trasera.
               td D2 - 1.5D / copa según curva del plano.
               td Se traza la copa delantera y la copa trasera desde D2 con el curvígrafo, siguiendo la forma indicada en el plano. La copa trasera es ligeramente más alta que la delantera para facilitar el movimiento del brazo.
               td Copa delantera y trasera / punto D1.
             tr
               td.text-center 6
-              td.fw-bold Unir y copiar la manga en dos.
+              td Unir y copiar la manga en dos.
               td No aplica.
               td Se une la manga completa verificando que las líneas laterales sean simétricas. Se copia la manga para obtener las dos piezas: delantera y trasera, separadas por la línea de centro hombro.
               td Centro hombro / líneas laterales.
             tr
               td.text-center 7
-              td.fw-bold Comprobar la copa con la curva de la sisa.
+              td Comprobar la copa con la curva de la sisa.
               td Copa = curva de sisa del corpiño.
               td Se mide la curva de la copa y se compara con la curva de la sisa del corpiño. Ambas deben coincidir en longitud para garantizar un ensamble correcto. Si hay diferencia se ajusta la copa con el curvígrafo.
               td Copa vs. sisa corpiño.
@@ -655,25 +657,25 @@
           tbody
             tr
               td.text-center 1
-              td.fw-bold Trazar el rectángulo base.
+              td Trazar el rectángulo base.
               td Ancho = 25 cm. Alto = 27 cm.
               td Se traza un rectángulo de 25 cm de ancho por 27 cm de alto. Este rectángulo constituye la estructura base sobre la que se construye la capucha.
               td Rectángulo base de 25 cm x 27 cm.
             tr
               td.text-center 2
-              td.fw-bold Marcar los puntos de referencia.
+              td Marcar los puntos de referencia.
               td Laterales = 3 cm / superior izquierdo = 5 cm / superior derecho = 2 cm.
               td En la base se marcan 3 cm hacia el interior desde cada esquina inferior. En la parte superior se marcan 5 cm desde la esquina izquierda y 2 cm desde la esquina derecha. Estos puntos definen la forma final de la capucha.
               td Puntos de referencia perimetrales.
             tr
               td.text-center 3
-              td.fw-bold Trazar los contornos de la capucha.
+              td Trazar los contornos de la capucha.
               td Curvas según la figura.
               td Con el curvígrafo se trazan los contornos superior e inferior de la capucha conectando los puntos de referencia marcados. La curva inferior define la línea de ensamble con el escote del corpiño y debe coincidir en medida con dicho escote.
               td Contornos curvos / línea ensamble escote.
             tr
               td.text-center 4
-              td.fw-bold Verificar y definir los bordes.
+              td Verificar y definir los bordes.
               td No aplica.
               td Se verifica que la línea de ensamble de la capucha coincida con el contorno del escote del corpiño. Se definen con precisión todos los bordes de costura antes de proceder al corte.
               td Línea escote / bordes de costura.
@@ -692,19 +694,19 @@
           tbody
             tr
               td.text-center 1
-              td.fw-bold Trazar el rectángulo base.
+              td Trazar el rectángulo base.
               td Según posición en el corpiño.
               td Se traza un rectángulo que define el tamaño total del bolsillo canguro, tomando como referencia las proporciones indicadas en el plano y su ubicación sobre el delantero del corpiño.
               td Rectángulo base del canguro.
             tr
               td.text-center 2
-              td.fw-bold Trazar la abertura interior.
+              td Trazar la abertura interior.
               td Curva según la figura.
               td Con el curvígrafo se traza la curva interior del bolsillo que define la abertura por donde se introducen las manos. Esta curva parte desde las esquinas inferiores y sube hacia el centro siguiendo la forma redondeada indicada en el plano.
               td Curva interior / abertura.
             tr
               td.text-center 3
-              td.fw-bold Definir la línea de cremallera y bordes.
+              td Definir la línea de cremallera y bordes.
               td Diagonal según el plano.
               td Se traza la línea diagonal de cremallera en la esquina superior derecha del bolsillo. Se verifican y definen todos los bordes de costura, asegurando que el bolsillo quede correctamente posicionado sobre el centro delantero del corpiño.
               td Línea cremallera / bordes de costura.
@@ -747,49 +749,49 @@
           tbody
             tr
               td.text-center 1
-              td.fw-bold Trazar la base.
+              td Trazar la base.
               td Holgura adaptada a tejido de punto.
               td Se traza la base de las mallas aplicando la holgura correspondiente al tipo de tejido de punto. Se definen las líneas de busto, cintura, cadera y tiro.
               td Líneas busto, cintura, cadera y tiro.
             tr
               td.text-center 2
-              td.fw-bold Definir los puntos de cadera.
+              td Definir los puntos de cadera.
               td G - G1 = 3 cm.
               td Desde G se desplazan 3 cm para obtener G1 en la pieza trasera. Se traza una línea paralela a la línea de cadera desde este punto.
               td Puntos G, G1 / línea cadera.
             tr
               td.text-center 3
-              td.fw-bold Construir los puntos de tiro.
+              td Construir los puntos de tiro.
               td E - E3 = 3 cm / E3 - E5 = 2 cm / E3 - E4 trasera = 2 cm.
               td Desde E se desplazan 3 cm para obtener E3. Desde E3 se desplazan 2 cm para obtener E5 y se une con G3. En la trasera, E3 - E4 equivale a 2 cm.
               td Puntos E3, E4, E5 / línea tiro.
             tr
               td.text-center 4
-              td.fw-bold Trazar la diagonal y el punto F1.
+              td Trazar la diagonal y el punto F1.
               td E4 - E6 trasera = E3 - E5 delantera / punto F1 = mitad E5 - F.
               td Se traza E4 - E6 en la trasera con la misma medida que E3 - E5 en la delantera. Se ubica F1 en el punto medio entre E5 y F para construir la curva del tiro.
               td Diagonal E5 - F / punto F1.
             tr
               td.text-center 5
-              td.fw-bold Construir la curva del tiro.
+              td Construir la curva del tiro.
               td G3 - F2 delantera = 4 cm / F1 - F2 trasera = 1.5 cm.
               td Desde G3 se miden 4 cm para obtener F2 en la delantera. En la trasera, desde F1 se miden 1.5 cm para obtener F2. Se traza la curva del tiro conectando todos los puntos.
               td Curva tiro delantera y trasera.
             tr
               td.text-center 6
-              td.fw-bold Trazar el escote delantero.
+              td Trazar el escote delantero.
               td E5 - F2 - F según la figura.
               td Se traza la línea del escote delantero siguiendo la curva que pasa por E5, F2 y F, tal como se indica en el plano.
               td Escote delantero E5 - F2 - F.
             tr
               td.text-center 7
-              td.fw-bold Trazar el escote trasero.
+              td Trazar el escote trasero.
               td E6 - E5 - F2 - F según la figura.
               td Se traza la línea del escote trasero siguiendo la curva que pasa por E6, E5, F2 y F, tal como se indica en el plano.
               td Escote trasero E6 - E5 - F2 - F.
             tr
               td.text-center 8
-              td.fw-bold Subir y conectar los puntos finales.
+              td Subir y conectar los puntos finales.
               td E6 - E7 trasera = E5 - E6 delantera = 2 cm / de E6 delantera y E7 trasera subir 0.5 cm.
               td Desde E6 en la trasera y E5 en la delantera se desplazan 2 cm para obtener E7 y E6 respectivamente. Desde cada uno de estos puntos se sube 0.5 cm y se conectan todos los puntos con el curvígrafo para terminar las líneas del escote.
               td Puntos E6, E7 / conexión final.
@@ -830,25 +832,25 @@
           tbody
             tr
               td.text-center 1
-              td.fw-bold Eliminar la cintura delantera y trasera.
+              td Eliminar la cintura delantera y trasera.
               td Según línea de cintura del plano.
               td A diferencia de las mallas, en el traje de dos piezas se elimina la entallada de cintura tanto en la pieza delantera como en la trasera, dejando el costado recto desde la línea de busto hasta la línea de cadera.
               td Líneas "eliminar cintura" delantera y trasera.
             tr
               td.text-center 2
-              td.fw-bold Ajustar la línea de cadera y costado.
+              td Ajustar la línea de cadera y costado.
               td Línea recta desde busto hasta cadera.
               td Se traza una línea recta por el costado que une la línea de busto con la línea de cadera, eliminando la curva de cintura. Esto genera la silueta característica del traje de dos piezas, más rectangular y menos entallada que las mallas.
               td Costado delantera y trasera.
             tr
               td.text-center 3
-              td.fw-bold Definir la separación entre las dos piezas.
+              td Definir la separación entre las dos piezas.
               td Línea de tiro como división.
               td Se define la línea de tiro como punto de separación entre la pieza superior y la pieza inferior del traje. Se verifica que ambas piezas queden con bordes de costura bien definidos en esta línea.
               td Línea tiro / división dos piezas.
             tr
               td.text-center 4
-              td.fw-bold Verificar y ajustar proporciones finales.
+              td Verificar y ajustar proporciones finales.
               td No aplica.
               td Se verifican las proporciones generales de ambas piezas, comprobando que la pieza superior e inferior sean coherentes entre sí en ancho de cadera y costado. Se definen todos los bordes de costura antes del despiece.
               td Líneas externas delantera y trasera.
